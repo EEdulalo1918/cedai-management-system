@@ -1,0 +1,201 @@
+/* Estilos generales reutilizables */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #c1c6c7;
+    background: linear-gradient(180deg,rgba(193, 198, 199, 1) 0%, rgba(181, 168, 168, 1) 50%, rgba(158, 158, 158, 1) 100%);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: #333;
+    line-height: 1.6;
+}
+
+main {
+
+    max-width: 800px;
+    min-width: 400px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: rgb(211, 208, 208);
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Título principal */
+h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ea4808;
+}
+
+/* Contenedor de imagen */
+.contenedor-imagen {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contenedor-imagen img {
+    max-width: 100%;
+    max-height: 300px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos base para formularios */
+.formulario-base {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Estilos para las etiquetas */
+label {
+    font-weight: 700;
+    color: #502c2c;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Estilos para los campos de entrada */
+input[type="text"],
+input[type="datetime-local"],
+input[type="file"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e04b4b;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="datetime-local"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #b00606;
+    outline: none;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+/* Campos de solo lectura */
+input[readonly],
+textarea[readonly],
+select[disabled] {
+    background-color: #f8f9fa;
+    color: #575d63;
+    cursor: not-allowed;
+}
+
+/* Estilo específico para textarea */
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Estilo para el campo de archivo */
+input[type="file"] {
+    padding: 8px;
+    border: 1px dashed #db3434;
+    border-radius: 5px;
+    background-color: #f8fafc;
+}
+
+/* Estilo para el texto pequeño */
+small {
+    color: #434747;
+    font-size: 0.85em;
+    margin-top: 5px;
+    display: block;
+}
+
+/* Estilos para los botones */
+.btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+/*boton de agregar*/
+.btn-primario {
+    background-color: #db4734;
+    color: white;
+}
+
+.btn-primario:hover {
+    background-color: #b92929;
+}
+/*botton de cancelar*/
+.btn-secundario {
+    background-color: #95a5a6;
+      
+}
+
+/*quitar diseño de enlaces*/
+ a{
+    text-decoration: none;
+    color: white; 
+}
+
+.btn-secundario:hover {
+    background-color: #7f8c8d;
+}
+/*boton de volver*/
+.btn-volver {
+    background-color: #e67d05;
+    color: white;
+}
+
+.btn-volver:hover {
+    background-color: #d43b0d;
+}
+
+/* Contenedor para botones */
+.contenedor-botones {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* Mensaje de respuesta */
+#mensaje {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    main {
+        margin: 10px;
+        padding: 15px;
+    }
+    
+    input[type="text"],
+    input[type="datetime-local"],
+    select,
+    textarea {
+        font-size: 14px;
+    }
+    
+    .contenedor-botones {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,305 @@
+body{
+    background: #c1c6c7;
+    background: linear-gradient(180deg,rgba(193, 198, 199, 1) 0%, rgba(181, 168, 168, 1) 50%, rgba(158, 158, 158, 1) 100%);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/*para ocultar formulario de la galeria y foto-srv*/
+.oculto{
+    display: none;
+    transition: all 09s ease;
+}
+
+.MainPrincipalPage{/*centrar la tabla en la pantalla*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+/*contenedor de la informacion(titulo y btn) y la tabla */
+.ContenInfo{
+    margin-top: 10PX;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow:0 0 30px 3px #000;
+}
+
+/*DISEÑO PARA LAS TABLAS*/
+
+/*bordes*/
+table, td{ 
+    border-collapse: separate; /* Requiere para border-spacing */
+    border-spacing: 10px 20px;
+}
+/*tabla*/
+table{/*para que separe del titulo y del btn*/
+    margin: 20px;
+    margin-top: 30px;  
+    
+}
+/**/
+
+/*titulos de encabezados de la tabla*/
+th{
+    background-color: #d44a0f;
+    color: white;
+    border-radius: 999px;
+    padding: 10px;
+    font-family: sans-serif;
+    box-shadow: 0 0 8px 1px #949696;
+}
+
+/*elementos de las tablas*/
+td{
+    text-align:center;
+    font-family: sans-serif;
+}
+/*enlace de detalles*/
+.aDetalles, .aEdit, .btnDelete{
+    display: inline-block;
+    border-radius: 10px;
+    padding: 5px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    cursor:pointer;
+
+}
+
+.aDetalles{
+    background-color: rgb(52, 147, 236);
+}
+
+.aDetalles:hover{
+     
+    border-radius: 20px;
+    box-shadow: 0 0 8px 1px #8999f1;
+    transform: scale(1.1);
+    transition: all 0.2s ease;
+}
+
+ /*enlace para editar*/
+.aEdit{
+    background-color: rgb(65, 238, 122);
+
+}
+
+.aEdit:hover{
+     
+    border-radius: 20px;
+    box-shadow: 0 0 8px 1px #a5a5a7;
+    transform: scale(1.1);
+    transition: all 0.2s ease;
+}
+/*btn para eliminar*/
+.btnDelete{
+    background-color: #e53e3e;
+
+}
+
+.btnDelete:hover{
+     
+    border-radius: 20px;
+    box-shadow: 0 0 8px 1px #a5a5a7;
+    transform: scale(0.9);
+    transition: all 0.2s ease;
+}
+
+/*titulo de la tabla*/
+.divTitulo{
+    width: 400px;
+}
+
+.divTitulo h2{
+    color: #000;
+    font-family: monospace;
+    font-size: 30px;
+    border: none;
+    border-bottom: 2px solid #580202;
+    border-bottom-width: 3px;
+}
+/*botones y enlaces para agregar*/
+.btnAgregar{
+    margin: 15px;
+    cursor:pointer;
+}
+
+a, .btnAgregar{
+    text-decoration: none;
+    border: none;
+    color: black;
+    text-align: center;
+    padding: 10px;
+    transition:  all 0.4s ease;
+    
+}
+
+.aAgregar a, .btnAgregar{
+    width: 100px;
+    display: inline-block;
+    color: rgb(250, 250, 250);
+    background-color: #a10b06;
+    border-radius: 25px;
+    box-shadow: -2px -2px 4px 1px #666666;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: all 0.2s ease;
+}
+
+.aAgregar a:hover, .btnAgregar:hover{
+    box-shadow: 2px 2px 8px 1px #666666;
+    transform: scale(1.15);
+    transition: all 0.2s ease;
+
+}
+/*titulo de la pagina*/
+.divTitlePage{
+    width: 300px;
+    border-radius: 30px;
+    background-color: #511013;
+    margin-top: 15px;
+    margin-left: 10px;
+    font-family: monospace;
+    
+}
+h1{
+    color: rgb(255, 255, 255);
+    padding: 0 10px;
+    font-size: 20px;
+
+}
+
+/*Forumulario para crear un nuevo registro en foto servio y en galeria*/
+
+/*contenedor del formulario*/
+.ContentFormulario{
+    width: auto;
+    margin-left: 8px;
+    border-radius: 20px;
+    padding: 20px;
+    border: 2px solid #4a0101;
+    
+}
+/*fieldset con formulario dentro*/
+.NomSection{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color: transparent;
+    padding-left: 10px;
+    padding-right: 20px;
+}
+
+/*formulario*/
+
+.frmCrear{
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+form fieldset{
+    margin: 12px;
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px solid #4a0101;
+}
+
+.btnAgregarRegistro{
+    
+    background-color: rgb(134, 243, 134);
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 0 8px 1px #565a56;
+    padding: 10px;
+    font-size: 15px;
+    cursor:pointer;
+    transition: all 0.2s ease;
+
+}
+
+.btnAgregarRegistro:hover{
+    transform: scale(1.15);
+    transition: all 0.2s ease;
+}
+
+/*Responsive*/
+@media (max-width: 900px) {
+    .main {
+        flex-direction: column;
+        text-align: center;
+        padding: 2px;
+    }
+    .ContenInfo{
+        max-width: 450px;
+    }
+    table, td{ 
+        border-collapse: separate;
+        border-spacing: 5px 8px;
+    }
+    /*tabla*/
+    table{
+        margin:auto;
+        margin-top: 15px;     
+    }
+
+    /*Formulario */
+
+    .frmCrear{
+        font-family: sans-serif;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+    }
+    .ContentFormulario{
+        margin-left: 8px;
+        border-radius: 20px;
+        padding: 5px;
+        border: 2px solid #4a0101;
+    }
+
+    /*fieldset con formulario dentro*/
+    .NomSection{
+        font-family:Georgia, 'Times New Roman', Times, serif;
+        background-color: transparent;
+        padding-left: 2px;
+        padding-right: 5px;
+}
+
+/*formulario*/
+
+    form fieldset{
+        margin: 6px;
+        padding: 10px;
+        border-radius: 20px;
+        border: 2px solid #4a0101;
+    }
+
+    th{
+        padding: 0 2px;
+        font-size: 12px;
+    }
+
+    .aDetalles, .aEdit, .btnDelete{
+    padding: 2px;
+    font-size: 10px;
+
+    }
+    .divTitlePage{
+    width: 200px;
+    
+    }
+
+    h1{
+        font-size: 18px;
+    }
+
+    .btnAgregarRegistro{
+        padding: 5px;
+        font-size: 12px
+    }
+
+
+}
