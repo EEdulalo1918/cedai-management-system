@@ -89,6 +89,35 @@ El sistema cuenta con autenticación de usuarios. Para ingresar se requiere un n
 
 ---
 
+<h2>Capturas</h2>
+
+<h3>Login</h3>
+<img src="assets/screenshots/login.png" width="900">
+
+<h3>INICIO</h3>
+<img src="assets/screenshots/inicio.png" width="900">
+
+<h3>COMENTARIOS</h3>
+<img src="assets/screenshots/comentarios.png" width="900">
+
+<h3>FOTOS DEL SERVICIO</h3>
+<img src="assets/screenshots/foto_servicio.png" width="900">
+
+<h3>GALERIA</h3>
+<img src="assets/screenshots/galeria.png" width="900">
+
+
+<h3>AVISOS</h3>
+<img src="assets/screenshots/avisos.png" width="900">
+
+<h3> Agregrar ejemplo</h3>
+<img src="assets/screenshots/agregar_aviso.png" width="500">
+
+<h3>Ejemplo de edición</h3>
+<img src="assets/screenshots/editar_aviso.png" width="500">
+<h3>Ejemplo 2</h3>
+<img src="assets/screenshots/editar_aviso1.png" width="500">
+
 ## 👤 Autor
 
 Desarrollado como proyecto de administración de contenido institucional.
